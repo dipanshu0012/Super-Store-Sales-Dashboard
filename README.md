@@ -48,8 +48,7 @@ It consolidates multiple data points — including **orders**, **profit**, and *
 ## 🛠️ Tools & Techniques
 
 - **Tool Used:** Microsoft Power BI  
-- **Data Preparation:** Power Query Editor  
-- **Data Modeling:** Relationships between Orders, Customers, and Regions  
+- **Data Preparation:** Power Query 
 - **Visual Techniques:** DAX Measures, Filters, Cards, Pie Charts, Line Charts, and Map Visualization  
 
 ## 📊 Visualizations Included
